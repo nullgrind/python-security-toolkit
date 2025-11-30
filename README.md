@@ -1,7 +1,7 @@
 
-# Advanced Python Security Automation Toolkit
+# Python Security Automation Toolkit
 
-A **Blue Team / SOC automation toolkit** simulating a miniature SIEM pipeline using Python to:
+A **Blue Team / SOC automation toolkit**  using Python to:
 
 - Parse authentication logs  
 - Detect brute-force attempts  
@@ -14,7 +14,6 @@ A **Blue Team / SOC automation toolkit** simulating a miniature SIEM pipeline us
 # 📁 Project Structure
 
 ```
-finalized_security_toolkit/
 │── README.md
 │── LICENSE
 │── .gitignore
@@ -64,7 +63,7 @@ finalized_security_toolkit/
 Clone the repo:
 
 ```bash
-git clone https://github.com/yourusername/python-security-toolkit.git
+git clone https://github.com/nullgrind/python-security-toolkit.git
 cd python-security-toolkit
 ```
 
@@ -74,13 +73,6 @@ cd python-security-toolkit
 python3 -m venv venv
 source venv/bin/activate   # Linux/Mac
 venv\Scripts\activate    # Windows
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
 
 ---
 
